@@ -1,0 +1,18 @@
+{
+    "minimum_free_disk_percent": 15,
+    "required_environment_variables": [
+        "PATH",
+        "TEMP",
+        "USERPROFILE"
+    ],
+    "required_tools": [
+        "git",
+        "python",
+        "pip"
+    ],
+    "optional_tools": [
+        "gcc",
+        "node",
+        "docker"
+    ]
+}

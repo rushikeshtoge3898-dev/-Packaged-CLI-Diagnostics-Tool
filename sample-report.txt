@@ -1,0 +1,42 @@
+# SAMPLE REPORT -- illustrative output only, generated for documentation purposes.
+# Run `devhealth` on your own machine to produce a real report.
+
+========================================
+      DEVHEALTH ENVIRONMENT REPORT      
+========================================
+
+Python
+----------------------------------------
+Version       : 3.12.5
+Executable    : C:\Python312\python.exe
+Implementation: CPython
+Status        : PASS
+
+Disk Space
+----------------------------------------
+Total         : 512.0 GB
+Used          : 328.0 GB
+Free          : 184.0 GB
+Free %        : 35.9%
+Status        : PASS
+
+Environment
+----------------------------------------
+PATH          : SET
+TEMP          : SET
+USERPROFILE   : SET
+Status        : PASS
+
+Developer Tools
+----------------------------------------
+Git           : Installed
+Python        : Installed
+pip           : Installed
+GCC           : Not Found
+Node.js       : Installed
+Docker        : Not Found
+Status        : PASS
+
+========================================
+Overall Status: PASS
+========================================

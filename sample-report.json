@@ -1,0 +1,45 @@
+{
+  "_sample_note": "Illustrative sample output only, generated for documentation purposes. Run devhealth --json for a real report.",
+  "python": {
+    "version": "3.12.5",
+    "major": 3,
+    "minor": 12,
+    "micro": 5,
+    "implementation": "CPython",
+    "executable": "C:\\Python312\\python.exe",
+    "status": "pass"
+  },
+  "disk": {
+    "path": "C:\\",
+    "total_gb": 512.0,
+    "used_gb": 328.0,
+    "free_gb": 184.0,
+    "free_percent": 35.9,
+    "minimum_required_percent": 15,
+    "status": "pass"
+  },
+  "environment": {
+    "variables": {
+      "PATH": true,
+      "TEMP": true,
+      "USERPROFILE": true
+    },
+    "missing": [],
+    "status": "pass"
+  },
+  "developer_tools": {
+    "required": {
+      "git": true,
+      "python": true,
+      "pip": true
+    },
+    "optional": {
+      "gcc": false,
+      "node": true,
+      "docker": false
+    },
+    "missing_required": [],
+    "status": "pass"
+  },
+  "overall_status": "pass"
+}
